@@ -1,0 +1,15 @@
+target/
+src/
+.git/
+.gitignore
+.idea/
+locust/
+!docker-compose.yml
+*.iml
+*.iws
+*.ipr
+pom.xml
+.vscode/
+k8s/
+*.yaml
+*.yml
